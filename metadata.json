@@ -1,0 +1,6 @@
+{
+  "name": "Señal 47",
+  "description": "Juego de terror analógico en español: vigila transmisiones CRT nocturnas, purga anomalías y explora cintas VHS malditas de 1994.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

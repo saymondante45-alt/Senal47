@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Señal 47</string>
+    <string name="station_subtitle">RED DE EMERGENCIA CIVIL // ESTACIÓN REPETIDORA 47</string>
+    <string name="nav_monitor">Cabina</string>
+    <string name="nav_tapes">Cintas VHS</string>
+    <string name="nav_manual">Manual</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="start_shift">INICIAR TURNO NOCTURNO</string>
+    <string name="continue_shift">SELECCIONAR TURNO</string>
+    <string name="purge_signal">PURGAR ANOMALÍA</string>
+    <string name="degauss_monitor">DESMAGNETIZAR CRT</string>
+    <string name="cut_power">CORTAR EMISIÓN</string>
+    <string name="tracking_label">TRACKING VHS</string>
+    <string name="cd_crt_feed">Transmisión de cámara de seguridad CRT</string>
+    <string name="cd_tape_frame">Fotograma recuperado de cinta VHS</string>
+    <string name="cd_mute_toggle">Alternar sonido de sintetizador analógico</string>
+</resources>
